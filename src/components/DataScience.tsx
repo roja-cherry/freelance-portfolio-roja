@@ -82,15 +82,7 @@ const DataScience = () => {
                     href="https://github.com/roja-cherry/music-genre-classifier_roja.git"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="
-      inline-block
-      border border-gray-600
-      hover:border-gray-400
-      px-6 py-2
-      rounded-lg
-      font-medium
-      transition
-    "
+                    className="inline-block border border-gray-600 hover:border-gray-400 px-6 py-2 rounded-lg font-medium transition"
                   >
                     View Code on GitHub
                   </a>
