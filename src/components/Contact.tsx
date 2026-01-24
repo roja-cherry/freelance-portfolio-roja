@@ -30,6 +30,14 @@ const Contact = () => {
           >
             WhatsApp
           </a>
+          <a
+            href="www.linkedin.com/in/rohit-joseph-ambooken-45167a1b5"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="border border-gray-600 hover:border-gray-400 px-8 py-4 rounded-xl font-semibold transition"
+          >
+            LinkedIn
+          </a>
         </div>
       </div>
     </section>
